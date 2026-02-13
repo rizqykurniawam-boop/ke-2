@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine My Love 💜</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #1a001f, #000000);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.container{
+    margin-top:10vh;
+    padding:20px;
+}
+
+h1{
+    font-size:30px;
+    color:#ff4dff;
+    text-shadow:0 0 10px #ff4dff, 0 0 25px #ff00ff;
+}
+
+.message{
+    max-width:700px;
+    margin:25px auto;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,0,255,0.3);
+    backdrop-filter:blur(10px);
+    line-height:1.8;
+    text-align:left;
+    box-shadow:0 0 25px rgba(255,0,255,0.3);
+    font-size:16px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    background:transparent;
+    color:#ff4dff;
+    border:2px solid #ff4dff;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff00ff;
+    color:white;
+    box-shadow:0 0 20px #ff00ff;
+}
+
+.star{
+    position:absolute;
+    color:#ff4dff;
+    animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+    0%,100%{opacity:0.2;}
+    50%{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🌙 Happy Valentine Sayangku 💜</h1>
+
+<div class="message">
+
+<b>Selamat Hari Valentine, sayangku.</b><br><br>
+
+Hari ini mungkin hanya satu tanggal di kalender, tapi bagiku ini adalah pengingat betapa berharganya kamu dalam hidupku. Terima kasih sudah hadir dan menjadi bagian dari setiap cerita yang aku jalani. Terima kasih atas sabarmu menghadapi sifatku, atas perhatian kecil yang sering kali kamu anggap biasa, padahal sangat berarti untukku.<br><br>
+
+Bersamamu, aku belajar bahwa cinta bukan hanya tentang kata “aku sayang kamu”, tetapi tentang tindakan, pengorbanan, dan komitmen untuk tetap bertahan dalam keadaan apa pun. Kamu adalah tempatku pulang, tempatku berbagi cerita, tempatku merasa aman dan diterima apa adanya.<br><br>
+
+Aku bersyukur karena Tuhan mempertemukan aku dengan seseorang sebaik dan setulus kamu. Dalam setiap doa, selalu ada namamu yang kusebut. Aku berharap hubungan kita tidak hanya indah hari ini, tetapi juga terus tumbuh, semakin dewasa, dan semakin kuat menghadapi apa pun di masa depan.<br><br>
+
+Jika suatu hari nanti kita diuji dengan masalah, semoga kita tetap memilih untuk saling menggenggam, bukan saling melepaskan. Jika ada jarak yang memisahkan, semoga hati kita tetap dekat. Dan jika ada perbedaan, semoga itu menjadi pelengkap, bukan pemisah.<br><br>
+
+Terima kasih sudah menjadi alasan aku tersenyum lebih banyak, tertawa lebih lepas, dan merasa dicintai sepenuh hati.<br><br>
+
+<b>Selamat Hari Valentine.<br>
+Aku mencintaimu hari ini, esok, dan seterusnya. 💕</b>
+
+</div>
+
+<button onclick="kirimWA()">Balas ke Aku 💌</button>
+
+</div>
+
+<script>
+
+function kirimWA(){
+var pesan="Aku juga mencintaimu hari ini, esok, dan seterusnya 💜💕";
+var url="https://wa.me/62882001089600?text="+encodeURIComponent(pesan);
+window.open(url,"_blank");
+}
+
+// Efek bintang neon
+function createStar(){
+    const star=document.createElement("div");
+    star.classList.add("star");
+    star.innerHTML="✨";
+    star.style.left=Math.random()*100+"vw";
+    star.style.top=Math.random()*100+"vh";
+    star.style.fontSize=Math.random()*10+10+"px";
+    document.body.appendChild(star);
+    setTimeout(()=>{star.remove();},4000);
+}
+setInterval(createStar,500);
+
+</script>
+
+</body>
+</html>
